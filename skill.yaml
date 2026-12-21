@@ -1,0 +1,6 @@
+name: "space-audit-kit"
+title: "Space Audit Kit"
+description: "Run a daily second review of your Muse spaces and dashboards after their automatic updates: check each one for correct data against its authoritative source and for updating on time against its schedule, then report briefly by panel. Report only, never fix anything directly."
+category: "Work and knowledge"
+include_in_prompt: false
+version: "1.0.0"
